@@ -1,0 +1,35 @@
+:root {
+  /* Brand Colors */
+  --brand-1: #5b6cf0;
+  --brand-2: #3d4ed1;
+
+  /* Gray Colors */
+  --gray-1: #1a1a1f;
+  --gray-2: #222228;
+  --gray-3: #2c2c33;
+  --gray-4: #9b9ba3;
+  --gray-5: #c7c7cf;
+  --gray-6: #e8e8ec;
+  --gray-7: #ffffff;
+
+  /* Font Family */
+  --font-family: "Inter", Arial, sans-serif;
+
+  /* Font Sizes */
+  --title1-size: 3rem;
+  --title2-size: 2rem;
+  --title3-size: 1.5rem;
+  --text-md-size: 1rem;
+  --text-sm-size: 0.875rem;
+  --text-xs-size: 0.75rem;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Line Heights */
+  --line-height-title: 1.2;
+  --line-height-text: 1.6;
+}
