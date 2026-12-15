@@ -274,3 +274,76 @@ a {
 .footer__logo {
   height: 28px;
 }
+
+/* ====== Modal ====== */
+.modal {
+  position: relative;
+  border: none;
+  border-radius: var(--radius-sm);
+  background-color: var(--gray-2);
+  color: var(--gray-7);
+  padding: 32px;
+  width: 400px;
+  max-width: calc(100% - 64px);
+}
+
+.modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal__close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background-color: transparent;
+  color: var(--gray-7);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.modal__title {
+  font-size: var(--title3-size);
+  line-height: var(--title3-line-height);
+  font-weight: var(--weight-semibold);
+  color: var(--gray-7);
+}
+
+.modal__text {
+  margin-top: 16px;
+  font-size: var(--text3-size);
+  line-height: var(--text3-line-height);
+  font-weight: var(--weight-regular);
+  color: var(--gray-4);
+}
+
+.modal__form {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal__input {
+  background-color: var(--gray-1);
+  border: 1px solid var(--gray-3);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  color: var(--gray-7);
+  font-size: var(--text3-size);
+  line-height: var(--text3-line-height);
+}
+
+.modal__input::placeholder {
+  color: var(--gray-4);
+}
+
+.modal__submit {
+  background-color: var(--brand-1);
+  border: 1px solid var(--brand-1);
+  border-radius: var(--radius-sm);
+  color: var(--gray-7);
+  padding: 14px 24px;
+  font-size: var(--text4-size);
+  line-height: var(--text4-line-height);
+  font-weight: var(--weight-semibold);
+}
