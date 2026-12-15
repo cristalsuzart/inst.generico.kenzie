@@ -23,10 +23,11 @@ a {
 .header__content {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 24px 32px;
+  padding: 24px var(--section-padding-inline);
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 16px;
 }
 
 .header__logo {
@@ -46,7 +47,7 @@ a {
 
 /* ====== Banner ====== */
 .banner {
-  padding: 96px 32px;
+  padding: var(--banner-padding-block) var(--section-padding-inline);
 }
 
 .banner__content {
@@ -88,7 +89,7 @@ a {
 
 /* ====== About ====== */
 .about {
-  padding: 64px 32px;
+  padding: var(--section-padding-block) var(--section-padding-inline);
 }
 
 .about__content {
@@ -97,7 +98,7 @@ a {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 48px;
+  gap: var(--content-gap);
 }
 
 .about__title {
@@ -119,7 +120,7 @@ a {
 
 /* ====== FAQ ====== */
 .faq {
-  padding: 64px 32px;
+  padding: var(--section-padding-block) var(--section-padding-inline);
 }
 
 .faq__content {
@@ -127,7 +128,7 @@ a {
   margin: 0 auto;
   display: flex;
   align-items: flex-start;
-  gap: 64px;
+  gap: var(--content-gap);
 }
 
 .faq__info {
@@ -187,7 +188,7 @@ a {
 
 /* ====== Comments ====== */
 .comments {
-  padding: 64px 32px;
+  padding: var(--section-padding-block) var(--section-padding-inline);
 }
 
 .comments__content {
@@ -195,7 +196,7 @@ a {
   margin: 0 auto;
   display: flex;
   flex-direction: row-reverse;
-  gap: 64px;
+  gap: var(--content-gap);
 }
 
 .comments__info {
@@ -266,7 +267,7 @@ a {
 /* ====== Footer ====== */
 .footer {
   border-top: 1px solid var(--gray-3);
-  padding: 32px;
+  padding: var(--section-padding-block) var(--section-padding-inline);
   display: flex;
   justify-content: center;
 }
@@ -346,4 +347,44 @@ a {
   font-size: var(--text4-size);
   line-height: var(--text4-line-height);
   font-weight: var(--weight-semibold);
+}
+
+/* ====== Responsivo ====== */
+@media (max-width: 1024px) {
+  .about__content,
+  .faq__content,
+  .comments__content {
+    flex-direction: column;
+  }
+
+  .about__text {
+    max-width: 100%;
+  }
+
+  .faq__info,
+  .comments__info {
+    position: static;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header__content {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .comments__card-header {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 425px) {
+  .header__button,
+  .banner__button,
+  .faq__button,
+  .modal__submit {
+    width: 100%;
+  }
 }
