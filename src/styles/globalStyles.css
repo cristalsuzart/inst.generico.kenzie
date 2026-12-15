@@ -40,4 +40,7 @@
 
   /* Radius */
   --radius-sm: 8px;
+
+  /* Layout */
+  --header-height: 99px;
 }

@@ -2,6 +2,7 @@ body {
   background-color: var(--gray-1);
   color: var(--gray-7);
   font-family: var(--font-family);
+  padding-top: var(--header-height);
 }
 
 a {
@@ -10,7 +11,13 @@ a {
 
 /* ====== Header ====== */
 .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--gray-1);
   border-bottom: 1px solid var(--gray-3);
+  z-index: 10;
 }
 
 .header__content {
@@ -119,11 +126,14 @@ a {
   max-width: 1200px;
   margin: 0 auto;
   display: flex;
+  align-items: flex-start;
   gap: 64px;
 }
 
 .faq__info {
   flex: 0 0 340px;
+  position: sticky;
+  top: calc(var(--header-height) + 32px);
 }
 
 .faq__title {
@@ -191,6 +201,8 @@ a {
 .comments__info {
   flex: 0 0 340px;
   align-self: flex-start;
+  position: sticky;
+  top: calc(var(--header-height) + 32px);
   background-color: var(--brand-1);
   border-radius: var(--radius-sm);
   padding: 32px;
