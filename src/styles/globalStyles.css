@@ -1,35 +1,43 @@
 :root {
   /* Brand Colors */
-  --brand-1: #5b6cf0;
-  --brand-2: #3d4ed1;
+  --brand-1: #4c6ef5;
+  --brand-2: #364fc7;
 
   /* Gray Colors */
-  --gray-1: #1a1a1f;
-  --gray-2: #222228;
-  --gray-3: #2c2c33;
-  --gray-4: #9b9ba3;
-  --gray-5: #c7c7cf;
-  --gray-6: #e8e8ec;
+  --gray-1: #191c1f;
+  --gray-2: #212529;
+  --gray-3: #343a40;
+  --gray-4: #adb5bd;
+  --gray-5: #ced4da;
+  --gray-6: #edf2ff;
   --gray-7: #ffffff;
 
   /* Font Family */
   --font-family: "Inter", Arial, sans-serif;
 
   /* Font Sizes */
-  --title1-size: 3rem;
-  --title2-size: 2rem;
-  --title3-size: 1.5rem;
-  --text-md-size: 1rem;
-  --text-sm-size: 0.875rem;
-  --text-xs-size: 0.75rem;
+  --title1-size: 52px;
+  --title2-size: 40px;
+  --title3-size: 32px;
+  --text1-size: 20px;
+  --text2-size: 18px;
+  --text3-size: 16px;
+  --text4-size: 16px;
+
+  /* Line Heights */
+  --title1-line-height: 72.8px;
+  --title2-line-height: 64px;
+  --title3-line-height: 44.8px;
+  --text1-line-height: 30px;
+  --text2-line-height: 27px;
+  --text3-line-height: 24px;
+  --text4-line-height: 24px;
 
   /* Font Weights */
   --weight-regular: 400;
-  --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
 
-  /* Line Heights */
-  --line-height-title: 1.2;
-  --line-height-text: 1.6;
+  /* Radius */
+  --radius-sm: 8px;
 }

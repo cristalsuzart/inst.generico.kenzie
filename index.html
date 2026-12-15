@@ -15,32 +15,34 @@
   </head>
   <body>
     <!-- ====== Header ====== -->
-    <header>
-      <div>
-        <img src="./src/assets/logo.svg" alt="Generic Course" />
-        <button type="button">Entrar para próxima turma</button>
+    <header class="header">
+      <div class="header__content">
+        <img class="header__logo" src="./src/assets/logo.svg" alt="Generic Course" />
+        <button class="header__button" type="button">Entrar para próxima turma</button>
       </div>
     </header>
 
     <main>
       <!-- ====== Section Banner ====== -->
-      <section>
-        <div>
-          <h1>Desenvolvendo <span>suas</span> próximas habilidades</h1>
-          <p>
+      <section class="banner">
+        <div class="banner__content">
+          <h1 class="banner__title">
+            Desenvolvendo <span class="banner__highlight">suas</span> próximas habilidades
+          </h1>
+          <p class="banner__text">
             Lorem Ipsum is simply dummy text of the printing and typesetting
             industry. Lorem Ipsum has been the industry's standard dummy text
             ever since the 1500s
           </p>
-          <button type="button">Sobre nós</button>
+          <button class="banner__button" type="button">Sobre nós</button>
         </div>
       </section>
 
       <!-- ====== Section About ====== -->
-      <section>
-        <div>
-          <h2>Quem somos nós?</h2>
-          <p>
+      <section class="about">
+        <div class="about__content">
+          <h2 class="about__title">Quem somos nós?</h2>
+          <p class="about__text">
             It is a long established fact that a reader will be distracted by
             the readable content of a page when looking at its layout. The point
             of using Lorem Ipsum is that it has a more-or-less normal
@@ -50,25 +52,25 @@
       </section>
 
       <!-- ====== Section FAQ ====== -->
-      <section>
-        <div>
+      <section class="faq">
+        <div class="faq__content">
           <!-- LEFT SIDE -->
-          <div>
-            <h2>Dúvidas frequentes</h2>
-            <p>
+          <div class="faq__info">
+            <h2 class="faq__title">Dúvidas frequentes</h2>
+            <p class="faq__text">
               Lorem Ipsum is simply dummy text of the printing and typesetting
               industry. Lorem Ipsum has been the industry's standard dummy
               text ever since the 1500s
             </p>
-            <button type="button">Entrar para próxima turma</button>
+            <button class="faq__button" type="button">Entrar para próxima turma</button>
           </div>
           <!-- RIGHT SIDE -->
-          <ul>
+          <ul class="faq__list">
             <!-- Question 1 -->
-            <li>
-              <article>
-                <h3>Quais matérias vou pagar?</h3>
-                <p>
+            <li class="faq__item">
+              <article class="faq__card">
+                <h3 class="faq__question">Quais matérias vou pagar?</h3>
+                <p class="faq__answer">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -77,10 +79,10 @@
               </article>
             </li>
             <!-- Question 2 -->
-            <li>
-              <article>
-                <h3>Tenho direito à cancelamento?</h3>
-                <p>
+            <li class="faq__item">
+              <article class="faq__card">
+                <h3 class="faq__question">Tenho direito à cancelamento?</h3>
+                <p class="faq__answer">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -89,10 +91,10 @@
               </article>
             </li>
             <!-- Question 3 -->
-            <li>
-              <article>
-                <h3>O acesso do curso é vitalício?</h3>
-                <p>
+            <li class="faq__item">
+              <article class="faq__card">
+                <h3 class="faq__question">O acesso do curso é vitalício?</h3>
+                <p class="faq__answer">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -101,10 +103,10 @@
               </article>
             </li>
             <!-- Question 4 -->
-            <li>
-              <article>
-                <h3>O acesso do curso é vitalício?</h3>
-                <p>
+            <li class="faq__item">
+              <article class="faq__card">
+                <h3 class="faq__question">O acesso do curso é vitalício?</h3>
+                <p class="faq__answer">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -117,27 +119,27 @@
       </section>
 
       <!-- ====== Section Comments ====== -->
-      <section>
-        <div>
+      <section class="comments">
+        <div class="comments__content">
           <!-- RIGHT SIDE -->
-          <div>
-            <h2>O que nossos alunos comentam?</h2>
-            <p>
+          <div class="comments__info">
+            <h2 class="comments__title">O que nossos alunos comentam?</h2>
+            <p class="comments__text">
               Lorem Ipsum is simply dummy text of the printing and typesetting
               industry. Lorem Ipsum has been the industry's standard dummy
               text ever since the 1500s
             </p>
           </div>
           <!-- LEFT SIDE -->
-          <ul>
+          <ul class="comments__list">
             <!-- Comment 1 -->
-            <li>
-              <article>
-                <header>
-                  <h3>Júlia Lima</h3>
-                  <p>Aluna na turma 2019</p>
+            <li class="comments__item">
+              <article class="comments__card">
+                <header class="comments__card-header">
+                  <h3 class="comments__author">Júlia Lima</h3>
+                  <p class="comments__role">Aluna na turma 2019</p>
                 </header>
-                <p>
+                <p class="comments__message">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -146,13 +148,13 @@
               </article>
             </li>
             <!-- Comment 2 -->
-            <li>
-              <article>
-                <header>
-                  <h3>Carlos Ino</h3>
-                  <p>Aluno na turma 2020</p>
+            <li class="comments__item">
+              <article class="comments__card">
+                <header class="comments__card-header">
+                  <h3 class="comments__author">Carlos Ino</h3>
+                  <p class="comments__role">Aluno na turma 2020</p>
                 </header>
-                <p>
+                <p class="comments__message">
                   It is a 🎨 established fact that a reader will be distracted by
                   the readable content of a page when looking at its layout. The
                   point of using Lorem Ipsum is that it has a more-or-less normal
@@ -161,13 +163,13 @@
               </article>
             </li>
             <!-- Comment 3 -->
-            <li>
-              <article>
-                <header>
-                  <h3>Camila Dias</h3>
-                  <p>Aluna na turma 2019</p>
+            <li class="comments__item">
+              <article class="comments__card">
+                <header class="comments__card-header">
+                  <h3 class="comments__author">Camila Dias</h3>
+                  <p class="comments__role">Aluna na turma 2019</p>
                 </header>
-                <p>
+                <p class="comments__message">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -176,13 +178,13 @@
               </article>
             </li>
             <!-- Comment 4 -->
-            <li>
-              <article>
-                <header>
-                  <h3>João Vaz</h3>
-                  <p>Aluno na turma 2019</p>
+            <li class="comments__item">
+              <article class="comments__card">
+                <header class="comments__card-header">
+                  <h3 class="comments__author">João Vaz</h3>
+                  <p class="comments__role">Aluno na turma 2019</p>
                 </header>
-                <p>
+                <p class="comments__message">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -191,13 +193,13 @@
               </article>
             </li>
             <!-- Comment 5 -->
-            <li>
-              <article>
-                <header>
-                  <h3>Gio Oliveira</h3>
-                  <p>Aluna na turma 2019</p>
+            <li class="comments__item">
+              <article class="comments__card">
+                <header class="comments__card-header">
+                  <h3 class="comments__author">Gio Oliveira</h3>
+                  <p class="comments__role">Aluna na turma 2019</p>
                 </header>
-                <p>
+                <p class="comments__message">
                   It is a long established fact that a reader will be distracted
                   by the readable content of a page when looking at its layout.
                   The point of using Lorem Ipsum is that it has a more-or-less
@@ -211,11 +213,11 @@
     </main>
 
     <!-- ====== Footer ====== -->
-    <footer>
-      <img src="./src/assets/logo.svg" alt="Generic Course" />
+    <footer class="footer">
+      <img class="footer__logo" src="./src/assets/logo.svg" alt="Generic Course" />
     </footer>
 
     <!-- ====== Modal ====== -->
-    <dialog></dialog>
+    <dialog class="modal"></dialog>
   </body>
 </html>
