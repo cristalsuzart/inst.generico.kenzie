@@ -21,7 +21,7 @@ a {
 }
 
 .header__content {
-  max-width: 1200px;
+  max-width: 1256px;
   margin: 0 auto;
   padding: 24px var(--section-padding-inline);
   display: flex;
@@ -93,7 +93,7 @@ a {
 }
 
 .about__content {
-  max-width: 1200px;
+  max-width: 1256px;
   margin: 0 auto;
   display: flex;
   align-items: flex-start;
@@ -124,7 +124,7 @@ a {
 }
 
 .faq__content {
-  max-width: 1200px;
+  max-width: 1256px;
   margin: 0 auto;
   display: flex;
   align-items: flex-start;
@@ -192,7 +192,7 @@ a {
 }
 
 .comments__content {
-  max-width: 1200px;
+  max-width: 1256px;
   margin: 0 auto;
   display: flex;
   flex-direction: row-reverse;
